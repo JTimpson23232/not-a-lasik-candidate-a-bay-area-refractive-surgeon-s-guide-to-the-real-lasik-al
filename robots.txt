@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jtimpson23232.github.io/not-a-lasik-candidate-a-bay-area-refractive-surgeon-s-guide-to-the-real-lasik-al/sitemap.xml
